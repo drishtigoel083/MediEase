@@ -1,0 +1,348 @@
+/* Doctors.css - Matching the new DocBook list mockup */
+.doc-app-container {
+    background-color: #F8F9F8;
+    min-height: 100vh;
+    padding-bottom: 40px;
+    font-family: 'Outfit', 'Inter', sans-serif;
+    color: #1A202C;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Wavy Header Decoration */
+.doc-app-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 300px;
+    background: linear-gradient(180deg, #E6EFEC 0%, rgba(248, 249, 248, 0) 100%);
+    z-index: 0;
+}
+
+.doc-content-wrapper {
+    position: relative;
+    z-index: 1;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Top Branding Nav */
+.doc-top-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.doc-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--primary);
+}
+
+.doc-top-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.my-appts-btn {
+    background: #1A3029;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lang-toggle-small {
+    font-size: 0.85rem;
+    color: #4A5568;
+    font-weight: 600;
+}
+
+/* Big Search Bar */
+.doc-main-search {
+    background: white;
+    border-radius: 50px;
+    padding: 8px 12px 8px 24px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    margin-bottom: 60px;
+}
+
+.doc-main-search input {
+    flex-grow: 1;
+    border: none;
+    font-size: 1.1rem;
+    outline: none;
+    padding: 10px;
+}
+
+.search-divider {
+    width: 1px;
+    height: 30px;
+    background: #E2E8F0;
+    margin: 0 20px;
+}
+
+.specialty-select {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: #2D3748;
+    cursor: pointer;
+}
+
+.doc-page-title {
+    text-align: center;
+    font-size: 2.2rem;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+
+/* Category Chips */
+.doc-chips-row {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 60px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.doc-chip {
+    background: white;
+    padding: 12px 24px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 700;
+    color: #4A5568;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+    cursor: pointer;
+    transition: all 0.2s;
+    white-space: nowrap;
+}
+
+.doc-chip.active {
+    background: #0D4D3A;
+    color: white;
+}
+
+.doc-chip:hover:not(.active) {
+    background: #edf2f7;
+}
+
+/* Category Section Headers */
+.cat-section-header {
+    background: #E6EFEC;
+    border-radius: 12px;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    margin-top: 40px;
+}
+
+.cat-info-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.cat-icon-square {
+    width: 40px;
+    height: 40px;
+    background: #0D4D3A;
+    color: white;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cat-info-left h2 {
+    font-size: 1.25rem;
+    margin: 0;
+}
+
+.cat-sort-right {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #4A5568;
+}
+
+.best-dropdown {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Doctor Cards */
+.doc-card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.doc-card-v2 {
+    background: white;
+    border-radius: 20px;
+    padding: 24px;
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    position: relative;
+}
+
+.doc-avatar-container {
+    position: relative;
+    width: 120px;
+    height: 120px;
+}
+
+.doc-avatar-circle {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: #EBF4F1;
+    border: 4px solid white;
+}
+
+.doc-avatar-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.doc-card-main-info {
+    flex-grow: 1;
+}
+
+.doc-name-row {
+    margin-bottom: 8px;
+}
+
+.doc-name-row h3 {
+    font-size: 1.3rem;
+    font-weight: 800;
+    margin-bottom: 4px;
+}
+
+.doc-rating-mini {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #1A202C;
+}
+
+.review-count {
+    font-weight: 500;
+    color: #718096;
+    margin-left: 5px;
+}
+
+.doc-specialty-text {
+    font-weight: 700;
+    font-size: 1rem;
+    color: #4A5568;
+    margin-bottom: 10px;
+}
+
+.doc-clinic-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #718096;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.doc-card-right-col {
+    text-align: right;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    min-width: 180px;
+}
+
+.doc-exp-info {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #4A5568;
+}
+
+.book-btn-v2 {
+    background: #1A3029;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.book-btn-v2:hover {
+    background: #0D4D3A;
+    transform: translateY(-2px);
+}
+
+/* Pagination */
+.doc-pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 60px;
+}
+
+.pag-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid #E2E8F0;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    color: #4A5568;
+    cursor: pointer;
+}
+
+.pag-btn.active {
+    color: var(--accent);
+    background: #FFF5F1;
+    border-color: #FFF5F1;
+}
+
+.pag-btn:hover:not(.active) {
+    background: #F7FAFC;
+}

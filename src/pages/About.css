@@ -1,0 +1,124 @@
+/* About.css */
+.about-page {
+    background-color: var(--bg-main, #FAFCFB);
+    min-height: 100vh;
+    padding-bottom: 80px;
+}
+
+.about-hero {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    padding: 140px 5% 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+.about-content h1 {
+    font-size: 3.5rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.typewriter {
+    overflow: hidden; 
+    border-right: .15em solid var(--accent);
+    white-space: nowrap;
+    margin: 0;
+    letter-spacing: .05em;
+    animation: 
+        typing 1.5s steps(30, end),
+        blink-caret .75s step-end infinite;
+}
+
+@keyframes typing {
+    from { width: 0 }
+    to { width: 100% }
+}
+
+@keyframes blink-caret {
+    from, auto { border-color: transparent }
+    50% { border-color: var(--accent); }
+}
+
+.about-content p {
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.stats-row {
+    display: flex;
+    gap: 40px;
+}
+
+.stat-box h2 {
+    font-size: 2.5rem;
+    color: var(--accent);
+    margin-bottom: 8px;
+    font-weight: 800;
+}
+
+.stat-box p {
+    color: var(--primary);
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.about-illustration {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.about-illustration img {
+    max-width: 100%;
+    animation: floatIllustration 8s infinite alternate ease-in-out;
+    mix-blend-mode: multiply;
+}
+
+@keyframes floatIllustration {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-20px); }
+}
+
+.about-mission {
+    max-width: 900px;
+    margin: 40px auto 0;
+    text-align: center;
+    background: white;
+    padding: 50px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.04);
+}
+
+.about-mission h2 {
+    font-size: 2.2rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.about-mission p {
+    font-size: 1.15rem;
+    color: var(--text-muted);
+    line-height: 1.8;
+}
+
+@media (max-width: 968px) {
+    .about-hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .stats-row { 
+        justify-content: center; 
+        flex-wrap: wrap;
+    }
+
+    .typewriter {
+        margin: 0 auto 20px auto;
+        display: inline-block;
+    }
+}

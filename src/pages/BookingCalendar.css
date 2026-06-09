@@ -1,0 +1,241 @@
+/* Booking Calendar Dark Theme - Exact match to mockup */
+.book-container {
+    background-color: #1c2723;
+    min-height: 100vh;
+    color: #e5e7eb;
+    font-family: 'Inter', sans-serif;
+    padding: 30px 20px 80px;
+}
+
+.book-title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+    color: #e5e7eb;
+}
+
+/* Legend */
+.book-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+
+.book-legend-item {
+    padding: 6px 16px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #f9fafb;
+}
+
+.bg-available {
+    background-color: #4b8260;
+}
+
+.bg-full {
+    background-color: var(--accent);
+    color: #fff;
+}
+
+.bg-holiday {
+    background-color: #df9e30;
+}
+
+.empty-cell {
+    background-color: #1c2723;
+    cursor: default;
+}
+
+/* Header Controls */
+.book-month-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.book-month-title {
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #e5e7eb;
+}
+
+.book-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.book-ctrl-btn {
+    background: transparent;
+    border: 1px solid #364841;
+    color: #e5e7eb;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.book-ctrl-icon {
+    background: transparent;
+    border: 1px solid #364841;
+    color: #e5e7eb;
+    padding: 8px;
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+/* Calendar Grid */
+.book-calendar {
+    border: 1px solid #364841;
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 40px;
+}
+
+.book-cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    background-color: #364841;
+    gap: 1px;
+    /* Borders */
+}
+
+/* Day Headers */
+.book-cal-header-day {
+    background-color: #1c2723;
+    padding: 12px 0;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #fff;
+}
+
+/* Day Cells */
+.book-cal-cell {
+    background-color: #1c2723;
+    min-height: 80px;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.book-cal-cell.available {
+    background-color: #3e684e;
+    color: #fff;
+}
+
+.book-cal-cell.bg-full {
+    background-color: var(--accent);
+    color: #fff;
+    cursor: default;
+}
+
+.book-cal-cell.bg-holiday {
+    background-color: #df9e30;
+    cursor: default;
+}
+
+.book-date-num {
+    text-align: right;
+    font-size: 0.9rem;
+}
+
+.book-date-status {
+    text-align: left;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* Time Slots */
+.book-slots-wrapper {
+    background-color: #1c2723;
+    border: 1px solid #364841;
+    border-radius: 8px;
+    padding: 16px;
+}
+
+.book-slots-title {
+    font-size: 1.25rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.book-time-header {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #e5e7eb;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.book-slots-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.book-slot-btn {
+    background-color: #273630;
+    border: 1px solid #364841;
+    color: #e5e7eb;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 1.05rem;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.2s;
+}
+
+.book-slot-btn.active {
+    background-color: #1c2723;
+    border: 1px solid #4b8260;
+    color: #e5e7eb;
+}
+
+.book-continue-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.book-continue-btn {
+    background-color: var(--accent);
+    color: white;
+    padding: 16px 48px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.book-continue-btn:hover {
+    background-color: #E85A2A;
+}
+
+@media print {
+    body {
+        background: white !important;
+    }
+
+    .book-container {
+        background: transparent;
+        padding: 0;
+    }
+
+    .no-print {
+        display: none !important;
+    }
+}
